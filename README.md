@@ -34,7 +34,7 @@ Sono un ragazzo giovane appassionato di informatica che ogni giorno cerca di imp
 ---
 
 ## 📊 Statistiche e Linguaggi
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=stefanobordese&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=stefanobordese&layout=compact&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=steb07-developer&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=steb07-developer&layout=compact&theme=radical)
 
 ---
